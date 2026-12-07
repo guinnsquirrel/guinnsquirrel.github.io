@@ -34,6 +34,10 @@
   ol.journey b{display:block;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;letter-spacing:.5px;color:var(--ink);margin-bottom:4px}
   ol.journey span{color:var(--muted)}
   .coda{font-style:italic;color:var(--muted);margin-top:6px}
+  ul.gallery{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:26px}
+  ul.gallery li{border:1px solid var(--line);overflow:hidden}
+  ul.gallery img{display:block;width:100%;height:220px;object-fit:cover}
+  ul.gallery figcaption{padding:10px 14px;font-size:13px;color:var(--muted)}
   footer{max-width:880px;margin:0 auto;padding:36px 28px 56px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px 24px}
   @media (max-width:600px){
     body{font-size:16px}
@@ -44,6 +48,7 @@
     .band{padding:0 20px}
     .band img{max-height:240px}
     .tag{letter-spacing:2px;font-size:12px}
+    ul.gallery img{height:180px}
   }
 </style>
 </head>
@@ -99,6 +104,16 @@
   <h2 class="sans">Beyond work</h2>
   <p class="lead">Technologist, visionist, strategist type chap. Father of two. Husband of one. Inspired by photography.</p>
   <p>Photography is how I slow down and look properly. The same habit serves me at work: finding the clean line through something complicated, and noticing what others walk past. Every photograph on this page is my own.</p>
+</section>
+
+<section>
+  <h2 class="sans">Photography</h2>
+  <p>I publish my photographs on <a href="https://unsplash.com/@thesilverperson">Unsplash</a>, where more than 140 of them are free to download and use. Architecture, minimalism, nature and the sky: the subjects that pull at me whenever I am out with a camera.</p>
+  <ul class="gallery sans">
+    <li><figure><img src="images/brutalist-block.jpg" alt="Brutalist concrete building against the sky" loading="lazy"><figcaption>Geometry doing the talking</figcaption></figure></li>
+    <li><figure><img src="images/monument-from-below.jpg" alt="Steel pipe monument seen from below" loading="lazy"><figcaption>Looking up</figcaption></figure></li>
+    <li><figure><img src="images/power-lines-fog.jpg" alt="Power lines fading into fog" loading="lazy"><figcaption>Lines into the fog</figcaption></figure></li>
+  </ul>
 </section>
 
 <footer class="sans"><span>&copy; 2026 Daniel Fox. Words and photographs, all rights reserved.</span><a href="https://github.com/guinnsquirrel">GitHub</a></footer>
